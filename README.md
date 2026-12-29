@@ -2,7 +2,7 @@
 
 ## Ajay Gangwar
 
-**Senior SDET** at C2TReDS, an RBI-regulated Trade Receivables Discounting System in India. Over eight years on the same fintech platform I have moved from full-stack engineering to leading its test automation strategy and architecture, across settlement, payment and compliance workflows.
+**Senior SDET** at M1xchange, where I lead test automation for UFX, a supply-chain finance application. Before joining in July 2026 I spent eight years at C2FO and C2TReDS, an RBI-regulated Trade Receivables Discounting System, moving from full-stack engineering to leading its test automation strategy and architecture across settlement, payment and compliance workflows.
 
 - **Current work:** leading **AI TestPilot**, which records UI and API activity, generates test cases with a language model and converts them into Playwright scripts for each release
 - **Architecture:** designed **Sentinel**, a multi-agent test automation platform (C4 model, hexagonal core, self-healing locators, multiple LLM providers)
@@ -30,10 +30,10 @@
 
 | Initiative | Outcome |
 |---|---|
-| **UFX Enterprise Automation Framework** | Playwright and TypeScript framework for UI, API and end-to-end testing of a supply-chain finance application, architected to scale to 50+ applications and 5,000+ tests on Azure DevOps |
-| **TReDS Performance Engineering** | JMeter workloads modelled from production data, simulating 50 concurrent buyers across GraphQL, S3 signed-URL and polling flows; identified bulk bid placement as the highest concurrency risk |
+| **UFX Enterprise Automation Framework** (M1xchange) | Playwright and TypeScript framework for UI, API and end-to-end testing of a supply-chain finance application, architected to scale to 50+ applications and 5,000+ tests on Azure DevOps |
+| **TReDS Performance Engineering** (C2TReDS) | JMeter workloads modelled from production data, simulating 50 concurrent buyers across GraphQL, S3 signed-URL and polling flows; identified bulk bid placement as the highest concurrency risk |
 | **Test engineering standards** | Master test plan, test strategy and framework guide; requirements-to-test traceability for every module; regression traceability for RBI audits |
-| **Verification tooling** | Independent invoice discount and settlement calculator, and a generator for valid seller and invoice test data |
+| **Verification tooling** (M1xchange) | Independent invoice discount and settlement calculator, and a generator for valid seller and invoice test data |
 
 <sub>Employer projects are described at a high level; their code belongs to the company.</sub>
 
@@ -47,6 +47,6 @@ Playwright · TypeScript · JavaScript · Jest · REST Assured · Postman · JMe
 
 ### Career
 
-Engineering Intern (2018) → Software Engineer (2018–2021) → SDET (2022–2023) → Senior SDET (2023–present), on the same RBI-regulated fintech platform.
+Engineering Intern, C2FO (2018) → Software Engineer, C2FO (2018–2021) → SDET, C2FO (2022–2023) → Senior SDET, C2TReDS (2023–2026) → Senior SDET, M1xchange (July 2026–present).
 
 **Education:** Master of Computer Applications (SRMS Institutions, AKTU) · Bachelor of Computer Applications (M.J.P. Rohilkhand University)
