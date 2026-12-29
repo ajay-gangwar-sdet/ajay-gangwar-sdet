@@ -32,7 +32,7 @@
 |---|---|
 | **UFX Enterprise Automation Framework** | Playwright and TypeScript framework for UI, API and end-to-end testing of a supply-chain finance application, architected to scale to 50+ applications and 5,000+ tests on Azure DevOps |
 | **TReDS Performance Engineering** | JMeter workloads modelled from production data, simulating 50 concurrent buyers across GraphQL, S3 signed-URL and polling flows; identified bulk bid placement as the highest concurrency risk |
-| **Test engineering standards** | Master test plan, test strategy and framework guide; 288 test cases across 11 modules with full requirements traceability; regression traceability for RBI audits |
+| **Test engineering standards** | Master test plan, test strategy and framework guide; requirements-to-test traceability for every module; regression traceability for RBI audits |
 | **Verification tooling** | Independent invoice discount and settlement calculator, and a generator for valid seller and invoice test data |
 
 <sub>Employer projects are described at a high level; their code belongs to the company.</sub>
